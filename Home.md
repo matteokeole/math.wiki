@@ -1,3 +1,10 @@
+### Todo
+
+- [ ] Review title sizes
+- [ ] Review table column names
+- [ ] Review highlighted text
+- [ ] Review line spacing
+
 ### 1. <samp>vec2</samp>
 
 #### 1.1. <samp>vec2</samp>
