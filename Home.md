@@ -1,6 +1,33 @@
 ### 1. <samp>vec2</samp>
 
-#### 1.1. <samp>operator []</samp>
+#### 1.1. <samp>vec2</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec2(T x, T y);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+<tr>
+<th>Description</th>
+<td>
+
+Initialize a <samp>vec2</samp> object.
+</td>
+</tr>
+</table>
+
+#### 1.2. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -30,7 +57,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 1.2. <samp>begin</samp>
+#### 1.3. <samp>begin</samp>
 
 <table>
 <tr>
@@ -58,7 +85,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 1.3. <samp>end</samp>
+#### 1.4. <samp>end</samp>
 
 <table>
 <tr>
@@ -89,7 +116,34 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 
 ### 2. <samp>vec3</samp>
 
-#### 2.1. <samp>operator []</samp>
+#### 2.1. <samp>vec2</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec3(T x, T y, T z);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+<tr>
+<th>Description</th>
+<td>
+
+Initialize a <samp>vec3</samp> object.
+</td>
+</tr>
+</table>
+
+#### 2.2. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -121,7 +175,34 @@ Return <mark>the value of the component at the provided index</mark>.
 
 ### 3. <samp>vec4</samp>
 
-#### 3.1. <samp>operator []</samp>
+#### 3.1. <samp>vec2</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec4(T x, T y, T z, T w);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+<tr>
+<th>Description</th>
+<td>
+
+Initialize a <samp>vec4</samp> object.
+</td>
+</tr>
+</table>
+
+#### 3.2. <samp>operator []</samp>
 
 <table>
 <tr>
