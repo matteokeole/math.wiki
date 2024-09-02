@@ -1,61 +1,70 @@
-### vec2
+### <samp>vec2</samp>
 
-#### 1.1.1. begin
+#### 1.1.1. <samp>begin</samp>
 
 <table>
-<tr>
-<th>Overload 1</th>
+	<tr>
+		<th>
+			Overloads
+		</th>
 <td>
 
 ```cpp
 typename std::array<T, 2>::iterator begin();
-```
-</td>
-</tr>
-<tr>
-<th>Overload 2</th>
-<td>
-
-```cpp
 typename std::array<T, 2>::const_iterator begin() const;
 ```
 </td>
-</tr>
-<tr>
-<th>Description</th>
+	</tr>
+	<tr>
+		<th>
+			Templates
+		</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+	<tr>
+		<th>
+			Description
+		</th>
 <td>
 
 Return an iterator to the beginning of the vector <mark>component array</mark>.
 </td>
-</tr>
+	</tr>
 </table>
 
-#### 1.1.2. end
+#### 1.1.2. <samp>end</samp>
 
 <table>
-<tr>
-<th>Overload 1</th>
+	<tr>
+		<th>
+			Overloads
+		</th>
 <td>
 
 ```cpp
 typename std::array<T, 2>::iterator end();
-```
-</td>
-</tr>
-<tr>
-<th>Overload 2</th>
-<td>
-
-```cpp
 typename std::array<T, 2>::const_iterator end() const;
 ```
 </td>
-</tr>
-<tr>
-<th>Description</th>
+	</tr>
+	<tr>
+		<th>
+			Templates
+		</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+	</tr>
+	<tr>
+		<th>
+			Description
+		</th>
 <td>
 
 Return an iterator to the end (i.e. the element after the last element) of the vector <mark>component array</mark>.
 </td>
-</tr>
+	</tr>
 </table>
