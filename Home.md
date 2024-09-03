@@ -16,6 +16,7 @@
 
 ```cpp
 vec2(T x, T y);
+vec2(const vec2&);
 ```
 </td>
 </tr>
@@ -184,6 +185,7 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 
 ```cpp
 vec3(T x, T y, T z);
+vec3(const vec3&);
 ```
 </td>
 </tr>
@@ -352,6 +354,7 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 
 ```cpp
 vec4(T x, T y, T z, T w);
+vec4(const vec4&);
 ```
 </td>
 </tr>
