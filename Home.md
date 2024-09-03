@@ -227,7 +227,7 @@ friend std::ostream& operator <<(std::ostream&, const vec2<T>&);
 <th>Description</th>
 <td>
 
-Return an string representation of the vector.
+Return a string representation of the vector.
 </td>
 </tr>
 </table>
@@ -452,7 +452,7 @@ friend std::ostream& operator <<(std::ostream&, const vec3<T>&);
 <th>Description</th>
 <td>
 
-Return an string representation of the vector.
+Return a representation of the vector.
 </td>
 </tr>
 </table>
@@ -677,7 +677,7 @@ friend std::ostream& operator <<(std::ostream&, const vec4<T>&);
 <th>Description</th>
 <td>
 
-Return an string representation of the vector.
+Return a string representation of the vector.
 </td>
 </tr>
 </table>
