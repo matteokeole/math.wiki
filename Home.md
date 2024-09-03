@@ -204,6 +204,34 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 </tr>
 </table>
 
+#### 1.8. Friend <samp>operator <<</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+friend std::ostream& operator <<(std::ostream&, const vec2<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return an string representation of the vector.
+</td>
+</tr>
+</table>
+
 ### 2. <samp>vec3</samp>
 
 #### 2.1. <samp>vec3</samp>
@@ -401,6 +429,34 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 </tr>
 </table>
 
+#### 2.8. Friend <samp>operator <<</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+friend std::ostream& operator <<(std::ostream&, const vec3<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return an string representation of the vector.
+</td>
+</tr>
+</table>
+
 ### 3. <samp>vec4</samp>
 
 #### 3.1. <samp>vec4</samp>
@@ -594,6 +650,34 @@ typename std::array<T, 4>::const_iterator end() const;
 <td>
 
 Return an iterator to the end (i.e. the element after the last element) of the vector <mark>component array</mark>.
+</td>
+</tr>
+</table>
+
+#### 3.8. Friend <samp>operator <<</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+friend std::ostream& operator <<(std::ostream&, const vec4<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return an string representation of the vector.
 </td>
 </tr>
 </table>
