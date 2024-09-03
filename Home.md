@@ -5,6 +5,8 @@
 - [ ] Review highlighted text
 - [ ] Review line spacing
 
+***
+
 ### 1. <samp>vec2</samp>
 
 #### 1.1. <samp>vec2</samp>
@@ -85,7 +87,35 @@ Return the dot product of the vector <mark>with another vector</mark>.
 </tr>
 </table>
 
-#### 1.4. <samp>operator []</samp>
+#### 1.4. <samp>operator =</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec2<T>& operator =(const vec2<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Assigns <mark>the provided components</mark> to the vector.
+</td>
+</tr>
+</table>
+
+#### 1.5. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -116,7 +146,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 1.5. <samp>begin</samp>
+#### 1.6. <samp>begin</samp>
 
 <table>
 <tr>
@@ -145,7 +175,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 1.6. <samp>end</samp>
+#### 1.7. <samp>end</samp>
 
 <table>
 <tr>
@@ -254,7 +284,35 @@ Return the dot product of the vector <mark>with another vector</mark>.
 </tr>
 </table>
 
-#### 2.4. <samp>operator []</samp>
+#### 2.4. <samp>operator =</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec3<T>& operator =(const vec3<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Assigns <mark>the provided components</mark> to the vector.
+</td>
+</tr>
+</table>
+
+#### 2.5. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -285,7 +343,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 2.5. <samp>begin</samp>
+#### 2.6. <samp>begin</samp>
 
 <table>
 <tr>
@@ -314,7 +372,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 2.6. <samp>end</samp>
+#### 2.7. <samp>end</samp>
 
 <table>
 <tr>
@@ -423,7 +481,35 @@ Return the dot product of the vector <mark>with another vector</mark>.
 </tr>
 </table>
 
-#### 3.4. <samp>operator []</samp>
+#### 3.4. <samp>operator =</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+vec4<T>& operator =(const vec4<T>&);
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Assigns <mark>the provided components</mark> to the vector.
+</td>
+</tr>
+</table>
+
+#### 3.5. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -454,7 +540,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 3.5. <samp>begin</samp>
+#### 3.6. <samp>begin</samp>
 
 <table>
 <tr>
@@ -483,7 +569,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 3.6. <samp>end</samp>
+#### 3.7. <samp>end</samp>
 
 <table>
 <tr>
