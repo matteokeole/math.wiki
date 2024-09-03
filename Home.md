@@ -176,7 +176,7 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 
 ### 2. <samp>vec3</samp>
 
-#### 2.1. <samp>vec2</samp>
+#### 2.1. <samp>vec3</samp>
 
 <table>
 <tr>
@@ -345,7 +345,7 @@ Return an iterator to the end (i.e. the element after the last element) of the v
 
 ### 3. <samp>vec4</samp>
 
-#### 3.1. <samp>vec2</samp>
+#### 3.1. <samp>vec4</samp>
 
 <table>
 <tr>
