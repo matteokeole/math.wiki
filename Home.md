@@ -25,6 +25,7 @@ vec2(T x, T y);
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -34,7 +35,56 @@ Initialize a <samp>vec2</samp> object.
 </tr>
 </table>
 
-#### 1.2. <samp>operator []</samp>
+#### 1.2. <samp>length</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float length() const;
+```
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the length of the vector.
+</td>
+</tr>
+</table>
+
+#### 1.3. <samp>dot</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float dot(const vec2<T>&) const;
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the dot product of the vector <mark>with another vector</mark>.
+</td>
+</tr>
+</table>
+
+#### 1.4. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -53,6 +103,7 @@ const T operator [](unsigned int index) const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -64,7 +115,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 1.3. <samp>begin</samp>
+#### 1.5. <samp>begin</samp>
 
 <table>
 <tr>
@@ -83,6 +134,7 @@ typename std::array<T, 2>::const_iterator begin() const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -92,7 +144,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 1.4. <samp>end</samp>
+#### 1.6. <samp>end</samp>
 
 <table>
 <tr>
@@ -141,6 +193,7 @@ vec3(T x, T y, T z);
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -150,7 +203,56 @@ Initialize a <samp>vec3</samp> object.
 </tr>
 </table>
 
-#### 2.2. <samp>operator []</samp>
+#### 2.2. <samp>length</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float length() const;
+```
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the length of the vector.
+</td>
+</tr>
+</table>
+
+#### 2.3. <samp>dot</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float dot(const vec3<T>&) const;
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the dot product of the vector <mark>with another vector</mark>.
+</td>
+</tr>
+</table>
+
+#### 2.4. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -169,6 +271,7 @@ const T operator [](unsigned int index) const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -180,7 +283,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 2.3. <samp>begin</samp>
+#### 2.5. <samp>begin</samp>
 
 <table>
 <tr>
@@ -199,6 +302,7 @@ typename std::array<T, 3>::const_iterator begin() const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -208,7 +312,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 2.4. <samp>end</samp>
+#### 2.6. <samp>end</samp>
 
 <table>
 <tr>
@@ -257,6 +361,7 @@ vec4(T x, T y, T z, T w);
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -266,7 +371,56 @@ Initialize a <samp>vec4</samp> object.
 </tr>
 </table>
 
-#### 3.2. <samp>operator []</samp>
+#### 3.2. <samp>length</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float length() const;
+```
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the length of the vector.
+</td>
+</tr>
+</table>
+
+#### 3.3. <samp>dot</samp>
+
+<table>
+<tr>
+<th>Overloads</th>
+<td>
+
+```cpp
+float dot(const vec4<T>&) const;
+```
+</td>
+</tr>
+<tr>
+<th>Templates</th>
+<td>
+
+<samp>T</samp> is float
+</td>
+</tr>
+<tr>
+<th>Description</th>
+<td>
+
+Return the dot product of the vector <mark>with another vector</mark>.
+</td>
+</tr>
+</table>
+
+#### 3.4. <samp>operator []</samp>
 
 <table>
 <tr>
@@ -285,6 +439,7 @@ const T operator [](unsigned int index) const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -296,7 +451,7 @@ Return <mark>the value of the component at the provided index</mark>.
 </tr>
 </table>
 
-#### 3.3. <samp>begin</samp>
+#### 3.5. <samp>begin</samp>
 
 <table>
 <tr>
@@ -315,6 +470,7 @@ typename std::array<T, 4>::const_iterator begin() const;
 
 <samp>T</samp> is float
 </td>
+</tr>
 <tr>
 <th>Description</th>
 <td>
@@ -324,7 +480,7 @@ Return an iterator to the beginning of the vector <mark>component array</mark>.
 </tr>
 </table>
 
-#### 3.4. <samp>end</samp>
+#### 3.6. <samp>end</samp>
 
 <table>
 <tr>
