@@ -123,8 +123,8 @@ Assigns <mark>the provided components</mark> to the vector.
 <td>
 
 ```cpp
-T& operator [](unsigned int index);
-const T operator [](unsigned int index) const;
+T& operator [](size_t index);
+const T operator [](size_t index) const;
 ```
 </td>
 </tr>
@@ -348,8 +348,8 @@ Assigns <mark>the provided components</mark> to the vector.
 <td>
 
 ```cpp
-T& operator [](unsigned int index);
-const T operator [](unsigned int index) const;
+T& operator [](size_t index);
+const T operator [](size_t index) const;
 ```
 </td>
 </tr>
@@ -573,8 +573,8 @@ Assigns <mark>the provided components</mark> to the vector.
 <td>
 
 ```cpp
-T& operator [](unsigned int index);
-const T operator [](unsigned int index) const;
+T& operator [](size_t index);
+const T operator [](size_t index) const;
 ```
 </td>
 </tr>
